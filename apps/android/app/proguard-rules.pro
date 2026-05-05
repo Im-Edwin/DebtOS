@@ -1,0 +1,4 @@
+-dontwarn okhttp3.internal.platform.**
+-keepattributes Signature
+-keep class com.google.gson.** { *; }
+-keep class com.debtos.family.data.** { *; }

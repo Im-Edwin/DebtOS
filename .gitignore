@@ -1,0 +1,15 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.local
+apps/*/.env
+apps/*/.env.local
+apps/api/prisma/dev.db
+apps/api/prisma/dev.db-journal
+
+apps/android/.gradle/
+apps/android/**/build/
+apps/android/local.properties
+apps/android/.idea/

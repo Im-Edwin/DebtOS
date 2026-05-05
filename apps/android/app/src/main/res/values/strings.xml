@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">DebtOS Family</string>
+    <string name="login_email">Correo</string>
+    <string name="login_password">Contrasena</string>
+    <string name="login_button">Entrar</string>
+    <string name="debts_title">Deudas</string>
+    <string name="refresh">Actualizar</string>
+    <string name="logout">Salir</string>
+    <string name="error_generic">Algo salio mal. Verifica URL de API y red.</string>
+
+    <string name="new_debt">Nueva deuda</string>
+    <string name="register_payment">Registrar pago</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="amount">Monto</string>
+    <string name="due_date">Vencimiento (AAAA-MM-DD)</string>
+    <string name="due_date_short">Vence:</string>
+    <string name="field_title">Concepto</string>
+    <string name="family_member">Familiar</string>
+    <string name="debt_pick">Deuda</string>
+    <string name="empty_debts">No hay deudas para mostrar todavia.</string>
+    <string name="member_hint">Solo ves tus deudas. El administrador registra obligaciones y abonos.</string>
+    <string name="no_users">No hay usuarios para asignar. Crea familiares desde la web (admin).</string>
+    <string name="no_debts">No hay deudas registradas.</string>
+</resources>
